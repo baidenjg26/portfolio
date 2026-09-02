@@ -40,75 +40,6 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 <p>I am a Business Analytics major at Miami University’s Farmer School of Business and Honors College. My work combines database analysis, market research, consulting, and client-facing experience. I am interested in using data and practical problem-solving to help teams improve decisions and workflows.</p>
 </section>
 <section>
-<h2>Skills</h2>
-<h3>Data &amp; Programming</h3>
-<ul class="chips">
-<li>SQL</li>
-<li>Python</li>
-<li>Database design</li>
-<li>Data querying</li>
-</ul>
-<h3>Analytics</h3>
-<ul class="chips">
-<li>Business analytics</li>
-<li>Statistical analysis</li>
-<li>Market research</li>
-<li>Data visualization</li>
-</ul>
-<h3>Business Tools</h3>
-<ul class="chips">
-<li>Microsoft Office</li>
-<li>Microsoft Excel</li>
-<li>AI tools</li>
-</ul>
-<h3>Consulting &amp; Communication</h3>
-<ul class="chips">
-<li>Client presentations</li>
-<li>Sales prospecting</li>
-<li>Customer service</li>
-<li>Team collaboration</li>
-</ul>
-</section>
-<section>
-<h2>Projects</h2>
-<article>
-<h3>SQL Database Design and Flight Analysis</h3>
-<p>I created relational database tables with primary keys, NOT NULL requirements, and CHECK constraints, then modified table structures with the ALTER TABLE function. I also wrote SQL queries for movie and flight data using joins, aggregation, subqueries, filtering, regular expressions, ordering, and a UNION function to examine delays, cancellations, aircraft, airports, and movie attributes. This work shows how I translate data questions into structured database queries.</p>
-<ul class="chips">
-<li>SQL</li>
-<li>Relational database design</li>
-<li>Data definition language (DDL)</li>
-<li>Data querying</li>
-<li>Joins</li>
-<li>Aggregation</li>
-<li>Subqueries</li>
-<li>Regular expressions</li>
-</ul>
-<p class="meta">
-<a href="https://github.com/baidenjg26/portfolio/tree/main/projects/project-1" rel="noopener">Files</a>
-</p>
-</article>
-</section>
-<section>
-<h2>Coursework</h2>
-<ul>
-<li>
-<strong>ISA 345 - Database Systems and Data Warehousing</strong>: I used this course’s database concepts directly in SQL work involving table design, constraints, joins, and analytical queries.</li>
-<li>
-<strong>ISA 401 - Business Intelligence and Data Visualization</strong>: I studied how to communicate business information through business intelligence and data visualization.</li>
-<li>
-<strong>ISA 381 - Concepts in Business Programming</strong>: I built a foundation in business programming that supports my Python work.</li>
-<li>
-<strong>ISA 365 - Statistical Monitoring and Design of Experiments</strong>: I studied statistical monitoring and experimental design for evaluating data and processes.</li>
-<li>
-<strong>ISA 225 - Principles of Business Analytics</strong>: I developed business analytics foundations that support research and recommendation work.</li>
-<li>
-<strong>ISA 125 - Introduction to Business Statistics</strong>: I studied introductory business statistics, supporting my approach to data analysis.</li>
-<li>
-<strong>ISA 235 - Information Technology and the Intelligent Enterprise</strong>: I examined the role of information technology in the intelligent enterprise, which connects to my interest in AI tools and business workflows.</li>
-</ul>
-</section>
-<section>
 <h2>Experience</h2>
 <article>
 <h3>P&amp;C Sales Intern, Arthur J. Gallagher</h3>
@@ -155,6 +86,75 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 <li>I facilitated 10+ professional development events as a member of the professional committee.</li>
 </ul>
 </article>
+</section>
+<section>
+<section>
+<h2>Projects</h2>
+<article>
+<h3>SQL Database Design and Flight Analysis</h3>
+<p>I created relational database tables with primary keys, NOT NULL requirements, and CHECK constraints, then modified table structures with the ALTER TABLE function. I also wrote SQL queries for movie and flight data using joins, aggregation, subqueries, filtering, regular expressions, ordering, and a UNION function to examine delays, cancellations, aircraft, airports, and movie attributes. This work shows how I translate data questions into structured database queries.</p>
+<ul class="chips">
+<li>SQL</li>
+<li>Relational database design</li>
+<li>Data definition language (DDL)</li>
+<li>Data querying</li>
+<li>Joins</li>
+<li>Aggregation</li>
+<li>Subqueries</li>
+<li>Regular expressions</li>
+</ul>
+<p class="meta">
+<a href="https://github.com/baidenjg26/portfolio/tree/main/projects/project-1" rel="noopener">Files</a>
+</p>
+</article>
+</section>
+<section>
+<h2>Coursework</h2>
+<ul>
+<li>
+<strong>ISA 345 - Database Systems and Data Warehousing</strong>: I used this course’s database concepts directly in SQL work involving table design, constraints, joins, and analytical queries.</li>
+<li>
+<strong>ISA 401 - Business Intelligence and Data Visualization</strong>: I studied how to communicate business information through business intelligence and data visualization.</li>
+<li>
+<strong>ISA 381 - Concepts in Business Programming</strong>: I built a foundation in business programming that supports my Python work.</li>
+<li>
+<strong>ISA 365 - Statistical Monitoring and Design of Experiments</strong>: I studied statistical monitoring and experimental design for evaluating data and processes.</li>
+<li>
+<strong>ISA 225 - Principles of Business Analytics</strong>: I developed business analytics foundations that support research and recommendation work.</li>
+<li>
+<strong>ISA 125 - Introduction to Business Statistics</strong>: I studied introductory business statistics, supporting my approach to data analysis.</li>
+<li>
+<strong>ISA 235 - Information Technology and the Intelligent Enterprise</strong>: I examined the role of information technology in the intelligent enterprise, which connects to my interest in AI tools and business workflows.</li>
+</ul>
+</section>
+<h2>Skills</h2>
+<h3>Data &amp; Programming</h3>
+<ul class="chips">
+<li>SQL</li>
+<li>Python</li>
+<li>Database design</li>
+<li>Data querying</li>
+</ul>
+<h3>Analytics</h3>
+<ul class="chips">
+<li>Business analytics</li>
+<li>Statistical analysis</li>
+<li>Market research</li>
+<li>Data visualization</li>
+</ul>
+<h3>Business Tools</h3>
+<ul class="chips">
+<li>Microsoft Office</li>
+<li>Microsoft Excel</li>
+<li>AI tools</li>
+</ul>
+<h3>Consulting &amp; Communication</h3>
+<ul class="chips">
+<li>Client presentations</li>
+<li>Sales prospecting</li>
+<li>Customer service</li>
+<li>Team collaboration</li>
+</ul>
 </section>
 <section>
 <h2>Education</h2>
